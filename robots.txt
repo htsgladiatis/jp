@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://job-person.ru/sitemap.xml
+Sitemap: https://j-person.ru/sitemap.xml

@@ -14,8 +14,8 @@
 
 declare(strict_types=1);
 
-$MAIL_TO   = 'lead@job-person.ru';        // куда присылать заявки
-$MAIL_FROM = 'no-reply@job-person.ru';    // адрес отправителя на вашем домене
+$MAIL_TO   = 'lead@j-person.ru';        // куда присылать заявки
+$MAIL_FROM = 'no-reply@j-person.ru';    // адрес отправителя на вашем домене
 $SUBJECT   = 'Заявка с сайта Job Person';
 
 header('Content-Type: application/json; charset=utf-8');
@@ -72,7 +72,7 @@ $headers = implode("\r\n", [
     'Reply-To: ' . $MAIL_FROM,
     'Content-Type: text/plain; charset=utf-8',
     'MIME-Version: 1.0',
-    'X-Mailer: job-person.ru',
+    'X-Mailer: j-person.ru',
 ]);
 
 $sent = @mail(
